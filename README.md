@@ -4,7 +4,7 @@ Final project, *Machine Learning for Earth and Environmental Sciences* (UNIL, 20
 
 Reactive transport codes read the stable mineral assemblage from a precomputed thermodynamic table at every cell
 and time step. This project trains four classifiers on that table (linear softmax, polynomial softmax, XGBoost,
-support vector machine) to predict the assemblage (10 classes) from Si/Mg and H/Mg in the Si–Mg–H system
+linear support vector machine) to predict the assemblage (10 classes) from Si/Mg and H/Mg in the Si–Mg–H system
 (773 K, 1 GPa), and compares them with the table inside a transport simulation.
 
 ## Content
@@ -33,8 +33,8 @@ pip install -r requirements.txt
 jupyter notebook phase_assemblage_ml.ipynb
 ```
 
-**On Google Colab:** open the notebook, set `REPO_URL` in the first code cell to the address of this repository,
-and run all cells. The first cell installs the libraries and downloads the repository.
+**On Google Colab:** open the notebook from this repository (File → Open notebook → GitHub) and run all cells.
+The first cell installs the libraries and downloads the repository (`REPO_URL`).
 
 `FULL_SEARCH = True` runs the full hyperparameter search (about 35 min on two cores); `False` uses the retained
 hyperparameters only.
@@ -54,7 +54,3 @@ Section 4 of the notebook loads these files and makes the comparison figures.
 ## Acknowledgements
 
 The code was written with the help of an AI assistant (Claude, Anthropic), with the agreement of the course instructor.
-
-## License
-
-MIT

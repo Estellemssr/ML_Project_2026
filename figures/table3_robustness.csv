@@ -1,0 +1,5 @@
+model,random_split_errors,spatial_block_errors,hidden 0.001-0.15,hidden 0.15-0.55,hidden 0.55-1.05,hidden 1.05-2.05,hidden 2.05-10.5,hidden 10.5-41.0
+softmax,21,52,99.8,99.8,93.3,99.9,99.8,98.7
+polynomial,39,103,92.4,98.4,84.8,99.4,99.7,6.2
+xgboost,90,559,89.9,82.6,43.7,85.0,99.8,98.7
+svm,11,67,97.2,99.8,84.0,99.9,99.9,99.0

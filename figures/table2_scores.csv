@@ -1,0 +1,19 @@
+model,set,accuracy_pct,MCC,macro_F1,errors
+softmax,train,99.92,0.9989,0.976,15
+softmax,validation,99.73,0.9963,0.926,52
+softmax,test,99.84,0.9975,0.99,32
+polynomial,train,99.85,0.998,0.971,28
+polynomial,validation,99.46,0.9927,0.836,103
+polynomial,test,99.74,0.996,0.978,51
+xgboost,train,100.0,1.0,1.0,0
+xgboost,validation,97.06,0.9602,0.822,559
+xgboost,test,99.4,0.9906,0.939,120
+svm,train,100.0,1.0,1.0,0
+svm,validation,99.65,0.9952,0.941,67
+svm,test,99.83,0.9974,0.985,33
+table (nearest grid point),test,99.66,0.9947,0.965,68
+softmax,"test, H/Mg < 2.5 (1268 points)",99.45,0.9926,0.795,7
+polynomial,"test, H/Mg < 2.5 (1268 points)",99.53,0.9936,0.796,6
+xgboost,"test, H/Mg < 2.5 (1268 points)",98.11,0.9747,0.772,24
+svm,"test, H/Mg < 2.5 (1268 points)",99.68,0.9957,0.796,4
+table (nearest grid point),"test, H/Mg < 2.5 (1268 points)",99.29,0.9904,0.786,9
