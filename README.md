@@ -53,4 +53,4 @@ Section 4 of the notebook loads these files and makes the comparison figures.
 
 ## Acknowledgements
 
-The code was written with the help of an AI assistant (Claude, Anthropic), with the agreement of the course instructor.
+The code was written with the help of an AI assistant (Claude, Anthropic).
