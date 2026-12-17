@@ -51,6 +51,6 @@ the four models in `models/`; only its outputs are provided in `transport_result
 
 Section 4 of the notebook loads these files and makes the comparison figures.
 
-## Acknowledgements
+## AI statement
 
-The code was written with the help of an AI assistant (Claude, Anthropic).
+I used Claude (Anthropic), an AI assistant, to help write the code and the text of this project.
